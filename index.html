@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expert Transport Managers - No Suits Required</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00062f',
+                        secondary: '#fcb900'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+        .hero-bg {
+            background-image: url('https://readdy.ai/api/search-image?query=Professional%20transport%20managers%20and%20logistics%20professionals%20working%20with%20trucks%20and%20commercial%20vehicles%20in%20a%20modern%20transport%20depot%2C%20clean%20white%20background%20on%20left%20side%20fading%20to%20detailed%20transport%20operations%20on%20right%20side%2C%20professional%20atmosphere%2C%20high%20contrast%20lighting%2C%20modern%20industrial%20setting&width=1920&height=800&seq=hero001&orientation=landscape');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .animate-fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.6s ease-out;
+        }
+        .animate-fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .btn-hover {
+            transition: all 0.3s ease;
+        }
+        .btn-hover:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <img style="width:200px" src="https://verkehrsleiter-sofort.com/wp-content/uploads/2022/10/Logo-e1729515362187.png">
+                </div>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-primary hover:text-secondary transition-colors">Home</a>
+                    <a href="#" class="text-primary hover:text-secondary transition-colors">Services</a>
+                    <a href="#" class="text-primary hover:text-secondary transition-colors">About</a>
+                    <a href="#" class="text-primary hover:text-secondary transition-colors">Contact</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-secondary text-white px-6 py-2 !rounded-button btn-hover whitespace-nowrap">
+                        Get Started
+                    </button>
+                    <button class="md:hidden w-8 h-8 flex items-center justify-center text-primary" id="mobile-menu-btn">
+                        <i class="ri-menu-line ri-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-white border-t" id="mobile-menu">
+            <div class="px-6 py-4 space-y-3">
+                <a href="#" class="block text-primary hover:text-secondary transition-colors">Home</a>
+                <a href="#" class="block text-primary hover:text-secondary transition-colors">Services</a>
+                <a href="#" class="block text-primary hover:text-secondary transition-colors">About</a>
+                <a href="#" class="block text-primary hover:text-secondary transition-colors">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg min-h-screen flex items-center">
+        <div class="w-full">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="max-w-2xl">
+                    <h1 class="text-5xl md:text-6xl font-bold text-primary mb-6 leading-tight">
+                        Expert Transport Managers<br>
+                        <span class="text-secondary">No Suits Required</span>
+                    </h1>
+                    <p class="text-xl text-gray-700 mb-8 leading-relaxed">
+                        We help transport service providers requiring a license to enter the market by providing expert transport managers who understand the real world of logistics.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-secondary text-white px-8 py-4 !rounded-button text-lg font-semibold btn-hover whitespace-nowrap">
+                            Get Your License Now
+                        </button>
+                        <button class="border-2 border-primary text-primary px-8 py-4 !rounded-button text-lg font-semibold btn-hover whitespace-nowrap hover:bg-primary hover:text-white">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl font-bold text-primary mb-4">Our Services</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive transport management solutions tailored to get you licensed and operational quickly
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow animate-fade-in">
+                    <div class="w-16 h-16 bg-[#6ec1e4] rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-truck-line ri-2x text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">Transport Manager Certification</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Get certified transport managers who meet all regulatory requirements without the corporate overhead
+                    </p>
+                </div>
+                <div class="text-center p-8 bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow animate-fade-in">
+                    <div class="w-16 h-16 bg-[#6ec1e4] rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-file-list-3-line ri-2x text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">License Application Support</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Complete assistance with transport license applications and regulatory compliance documentation
+                    </p>
+                </div>
+                <div class="text-center p-8 bg-white rounded-lg shadow-lg hover:shadow-xl transition-shadow animate-fade-in">
+                    <div class="w-16 h-16 bg-[#6ec1e4] rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="ri-time-line ri-2x text-white"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">Fast Track Processing</h3>
+                    <p class="text-gray-600 leading-relaxed">
+                        Expedited service to get your transport business licensed and operational in record time
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="animate-fade-in">
+                    <img src="https://readdy.ai/api/search-image?query=Professional%20transport%20managers%20in%20casual%20work%20attire%20working%20with%20logistics%20documentation%20and%20transport%20vehicles%2C%20realistic%20workplace%20environment%2C%20modern%20transport%20depot%20setting%2C%20professional%20but%20approachable%20atmosphere&width=600&height=400&seq=why001&orientation=landscape" 
+                         alt="Transport professionals at work" 
+                         class="rounded-lg shadow-lg object-cover w-full h-96">
+                </div>
+                <div class="animate-fade-in">
+                    <h2 class="text-4xl font-bold text-primary mb-6">Why Choose Our Transport Managers?</h2>
+                    <p class="text-xl text-gray-600 mb-8">
+                        Our transport managers bring real-world experience without the corporate bureaucracy. They understand the industry from the ground up.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-check-line text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Industry Experience</h4>
+                                <p class="text-gray-600">Years of hands-on experience in transport operations and logistics management</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-check-line text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Regulatory Compliance</h4>
+                                <p class="text-gray-600">Full knowledge of transport regulations and licensing requirements</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-6 h-6 bg-secondary rounded-full flex items-center justify-center mr-4 mt-1">
+                                <i class="ri-check-line text-white text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary mb-1">Cost Effective</h4>
+                                <p class="text-gray-600">Professional service without the overhead of traditional consulting firms</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Steps -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl font-bold text-primary mb-4">Simple 4-Step Process</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Getting your transport license has never been easier with our streamlined process
+                </p>
+            </div>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center animate-fade-in">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Initial Consultation</h3>
+                    <p class="text-gray-600">
+                        We assess your specific transport business needs and requirements
+                    </p>
+                </div>
+                <div class="text-center animate-fade-in">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Manager Assignment</h3>
+                    <p class="text-gray-600">
+                        We match you with the perfect transport manager for your operation
+                    </p>
+                </div>
+                <div class="text-center animate-fade-in">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">License Application</h3>
+                    <p class="text-gray-600">
+                        Complete preparation and submission of all required documentation
+                    </p>
+                </div>
+                <div class="text-center animate-fade-in">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mx-auto mb-6 text-white text-2xl font-bold">
+                        4
+                    </div>
+                    <h3 class="text-xl font-bold text-primary mb-3">Go Live</h3>
+                    <p class="text-gray-600">
+                        Your transport business is licensed and ready to operate legally
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-16 animate-fade-in">
+                <h2 class="text-4xl font-bold text-primary mb-4">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600">
+                    Real feedback from transport companies we've helped get licensed
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-lg animate-fade-in">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20middle-aged%20male%20transport%20company%20owner%2C%20confident%20expression%2C%20business%20casual%20attire%2C%20clean%20background&width=80&height=80&seq=test001&orientation=squarish" 
+                             alt="Client testimonial" 
+                             class="w-16 h-16 rounded-full border-4 border-secondary object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-primary">Michael Rodriguez</h4>
+                            <p class="text-gray-600">Rodriguez Logistics</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic leading-relaxed">
+                        "The team helped us get our transport license in just 3 weeks. Their manager understood our needs perfectly and made the whole process seamless."
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg animate-fade-in">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20female%20transport%20business%20owner%2C%20confident%20smile%2C%20business%20attire%2C%20clean%20background&width=80&height=80&seq=test002&orientation=squarish" 
+                             alt="Client testimonial" 
+                             class="w-16 h-16 rounded-full border-4 border-secondary object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-primary">Sarah Johnson</h4>
+                            <p class="text-gray-600">Johnson Transport Services</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic leading-relaxed">
+                        "Finally, a service that speaks our language. No corporate jargon, just practical solutions that work for real transport businesses."
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-lg animate-fade-in">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20headshot%20of%20a%20male%20transport%20company%20director%2C%20experienced%20look%2C%20casual%20business%20attire%2C%20clean%20background&width=80&height=80&seq=test003&orientation=squarish" 
+                             alt="Client testimonial" 
+                             class="w-16 h-16 rounded-full border-4 border-secondary object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-primary">David Thompson</h4>
+                            <p class="text-gray-600">Thompson Freight</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic leading-relaxed">
+                        "Cost-effective, professional, and fast. We were operational within a month thanks to their expert transport manager."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-secondary">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="animate-fade-in">
+                <h2 class="text-4xl font-bold text-white mb-6">
+                    Ready to Get Your Transport License?
+                </h2>
+                <p class="text-xl text-white mb-8 max-w-3xl mx-auto">
+                    Don't let licensing delays hold back your transport business. Our expert managers are ready to help you get operational quickly and legally.
+                </p>
+                <button class="bg-white text-primary px-12 py-4 !rounded-button text-lg font-semibold btn-hover whitespace-nowrap">
+                    Start Your Application Today
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <span class="text-2xl font-['San-Serif'] text-secondary mb-4 block">Brand Logo</span>
+                    <p class="text-gray-300 leading-relaxed">
+                        Expert transport managers helping businesses get licensed and operational without the corporate overhead.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-secondary transition-colors">Transport Manager Certification</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">License Applications</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">Regulatory Compliance</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">Fast Track Processing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-secondary transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">Our Team</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-secondary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Info</h4>
+                    <div class="space-y-3 text-gray-300">
+                        <div class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line"></i>
+                            </div>
+                            <span>+49 123 456 7890</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line"></i>
+                            </div>
+                            <span>info@transport-managers.com</span>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3 mt-1">
+                                <i class="ri-map-pin-line"></i>
+                            </div>
+                            <span>Berlin, Germany</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 mb-4 md:mb-0">
+                        © 2025 | <a href="#">Brand Name</a> | All rights reserved | Developed by:<a href="#"> Rezwan Ul Bari</a>
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-secondary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-secondary transition-colors">
+                            <i class="ri-twitter-x-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-secondary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-700 rounded-full flex items-center justify-center hover:bg-secondary transition-colors">
+                            <i class="ri-instagram-fill"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="scroll-animations-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.animate-fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
